@@ -1,0 +1,24 @@
+{
+  "name": "veilink-example-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Example Veiled bot that plays music through Veilink.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veiled-official/veilink.git",
+    "directory": "example/bot"
+  },
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.4",
+    "ws": "^8.18.0"
+  }
+}

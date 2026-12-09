@@ -1,0 +1,8 @@
+AGENTS.md
+node_modules/
+apps/veilink/config.js
+.env
+*.log
+.DS_Store
+logs/
+docs/
