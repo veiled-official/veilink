@@ -3,7 +3,7 @@ import { resolve } from 'node:path';
 import { runProcess } from './childProcess.js';
 import { logger } from './logger.js';
 
-const BASE_ARGS = ['--quiet', '--no-warnings', '--ignore-config'];
+const BASE_ARGS = ['--quiet', '--no-warnings', '--ignore-config', '--force-ipv4'];
 
 export function cookieArgs(cookies) {
   if (!cookies) return [];

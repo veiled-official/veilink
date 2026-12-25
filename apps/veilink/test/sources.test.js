@@ -148,3 +148,15 @@ test('yt-dlp gets --cookies only when the cookies file exists', async () => {
   assert.equal(calls[1].includes('--cookies'), false);
   assert.equal(calls[2].includes('--cookies'), false);
 });
+
+test('yt-dlp uses IPv4 for searches and streams', async () => {
+  const calls = [];
+  const run = async (binary, args) => {
+    calls.push(args);
+    return '{"url":"https://cdn/x"}';
+  };
+  const ytdlp = createYtDlp({ run });
+  await ytdlp.info('ytsearch10:505');
+  await ytdlp.stream('https://www.youtube.com/watch?v=v1');
+  assert.ok(calls.every((args) => args.includes('--force-ipv4')));
+});

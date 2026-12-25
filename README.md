@@ -8,7 +8,7 @@ The server lives in `apps/veilink/`. File paths in this README are relative to t
 
 - Node.js 22.13 or newer.
 - `ffmpeg` and `ffprobe` on `PATH`.
-- `yt-dlp` on `PATH` for YouTube, SoundCloud, Spotify matches and other sites. Run `yt-dlp -U` if YouTube stops working.
+- `yt-dlp` on `PATH` for YouTube, SoundCloud, Spotify matches and other sites. Run `yt-dlp -U` if YouTube stops working. Veilink runs `yt-dlp` with `--force-ipv4`, because YouTube can block the IPv6 address of a server.
 
 ## Setup
 
